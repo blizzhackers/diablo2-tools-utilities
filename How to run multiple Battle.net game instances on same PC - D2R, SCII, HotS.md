@@ -4,9 +4,23 @@
 
 2. You need as many blizzard accounts as many instances you want to run at the same time.Licenses of non-free games should be bought for each account involved.Open each Bnet account, on top left click Settings.Select “App” and scroll to bottom and check the box “Allow Multiple instances of Battle.net”. Also a bit up, for On Game Launch choose “Exit Battle.net completely”, from drop down list.Do this on each new account you made by logging out and logging into the other.It is not against the TOS to run multiple windows of same game, in the same time, one after another, as long as you DO NOT USE any kind of automation on them.
 
-3. Make copies of your game folders as many times as you want running, like:…/Diablo II Resurrected…/Diablo II Resurrected_2…/Diablo II Resurrected_3……/StarCraft II…/StarCraft II_2……/Heroes of the Storms…/Heroes of the Storms_2
+3. Make copies of your game folders as many times as you want running, like:
+	- .../Diablo II Resurrected
+	- .../Diablo II Resurrected_2
+	- .../Diablo II Resurrected_3
+	- .../StarCraft II
+	- .../StarCraft II_2
+	- .../Heroes of the Storms
+	- .../Heroes of the Storms_2
 
-4. On your desktop make shortcuts of your game launchers, finding them in main folders of the game:d2r1 with target “…\Diablo II Resurrected\Diablo II Resurrected Launcher.exe”d2r2 with target “…\Diablo II Resurrected_2\Diablo II Resurrected Launcher.exe”d2r3 with target “…\Diablo II Resurrected_3\Diablo II Resurrected Launcher.exe”…sc2-1 with target “…\StarCraft II\StarCraft II.exe”sc2-2 with target “…\StarCraft II_2\StarCraft II.exe”…hots1 with target “…\Heroes of the Storm\Heroes of the Storm.exe”hots2 with target “…\Heroes of the Storm_2\Heroes of the Storm.exe”
+4. On your desktop make shortcuts of your game launchers, finding them in main folders of the game:
+	- d2r1 with target “…\Diablo II Resurrected\Diablo II Resurrected Launcher.exe”
+	- d2r2 with target “…\Diablo II Resurrected_2\Diablo II Resurrected Launcher.exe”
+	- d2r3 with target “…\Diablo II Resurrected_3\Diablo II Resurrected Launcher.exe”
+	- sc2-1 with target “…\StarCraft II\StarCraft II.exe”
+	- sc2-2 with target “…\StarCraft II_2\StarCraft II.exe”
+	- hots1 with target “…\Heroes of the Storm\Heroes of the Storm.exe”
+	- hots2 with target “…\Heroes of the Storm_2\Heroes of the Storm.exe”
 
 5. Go to download the free “Process Explorer” app, from Microsoft https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer.R-click “procexp64.exe”, select Properties - Compatibility and check the box “Run this program as an administrator”Make a shortcut of procexp64.exe on your desktop, or pin it to the taskbar.
 
