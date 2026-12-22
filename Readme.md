@@ -1,3 +1,5 @@
+[How to run multiple Battle.net game instances on same PC: D2R, SCII, HotS](https://github.com/blizzhackers/diablo2-tools-utilities/blob/master/How%20to%20run%20multiple%20Battle.net%20game%20instances%20on%20same%20PC%20-%20D2R%2C%20SCII%2C%20HotS.md)
+
 Diablo II + Lord of Destruction files
 
 * [D2LoD key utilities](https://github.com/blizzhackers/D2LoD-files/tree/master/D2LoD-key-utilities/): cdkey viewer, defaultkey changer, loaderkey creator
