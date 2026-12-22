@@ -28,6 +28,8 @@
 
 7. Using Process Explorer from step.5, go to the desired *.exe (D2R.exe, SC2_x64.exe, or HeroesOfTheStorm_x64.exe) process and force close the Handles.View → Show Lower Pane (Ctrl+L), first tab, find them in the list, Right click → Close Handle
 
+![PE image](https://github.com/blizzhackers/diablo2-tools-utilities/blob/master/d2r%20pe.jpg)
+
 >*Right click → Close Handle*
 
     *Diablo II Resurrected*
