@@ -18,7 +18,7 @@ Diablo II + Lord of Destruction files
 
 * [D2ChannelBot](https://github.com/fatboi615/D2ChannelBot) by @fatboi615 - a clean and simple Diablo 2 channel bot that tracks Chaos Sanctuary and Baal runs.
 
-* [a modded soloPlay](https://github.com/fatboi615/D2ChannelBot) by @fatboi615 - softcore ladder, Hammerdin + Lightning Sorc + Whirlwind Barb
+* [a modded soloPlay with party](https://github.com/fatboi615/kolbot-SoloPlay-party) by @fatboi615 - softcore ladder, Hammerdin + Lightning Sorc + Whirlwind Barb
 
 * other utilities: 
 	* [Plugy](http://plugy.free.fr/en/index.html)
