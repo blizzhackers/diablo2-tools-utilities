@@ -55,10 +55,8 @@
         \Sessions\1\BaseNamedObjects\StarCraft II IPC Mem
 
     *Heroes of the Storm*
-
      Event
         \Sessions\1\BaseNamedObjects\Heroes of the Storm Game Application
-
      Section
         \Sessions\1\BaseNamedObjects\Heroes of the Storm IPC Mem
 
